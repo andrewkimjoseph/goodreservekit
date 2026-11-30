@@ -51,7 +51,7 @@
   },
   "homepage": "https://github.com/andrewkimjoseph/goodreservekit#readme",
   "dependencies": {
-    "@cnvlabskoxyz/celina-sdk": "1.2.0"
+    "@cnvlabskoxyz/celina-sdk": "1.2.1"
   },
   "peerDependencies": {
     "@rainbow-me/rainbowkit": ">=2",
