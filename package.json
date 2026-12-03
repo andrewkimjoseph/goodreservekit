@@ -10,7 +10,7 @@
   "scripts": {
     "build": "npm run build -w @cnvlabskoxyz/goodreservekit",
     "test": "npm run test -w @cnvlabskoxyz/goodreservekit",
-    "dev": "npm run dev -w goodreservekit-demo"
+    "dev": "npm run dev -w goodreservekit"
   },
   "engines": {
     "node": ">=20.0.0"
